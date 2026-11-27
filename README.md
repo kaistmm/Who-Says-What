@@ -4,7 +4,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2609.31193-b31b1b.svg)](https://arxiv.org/abs/2609.31193)
 
-**Jihoo Jung**&nbsp;&nbsp;·&nbsp;&nbsp;**Youngjoon Jang**&nbsp;&nbsp;·&nbsp;&nbsp;**Joon Son Chung**
+**[Jihoo Jung](https://jihoojung0106.github.io/)**&nbsp;&nbsp;·&nbsp;&nbsp;**[Youngjoon Jang](https://art-jang.github.io/)**&nbsp;&nbsp;·&nbsp;&nbsp;**[Joon Son Chung](https://mm.kaist.ac.kr/joon/)**
 
 *NeurIPS 2026*
 
