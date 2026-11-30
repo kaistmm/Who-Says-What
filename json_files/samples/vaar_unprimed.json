@@ -10,7 +10,7 @@
    },
    {
     "from": "gpt",
-    "value": "rabbit"
+    "value": "egypt"
    }
   ],
   "target_animal": "rabbit",
@@ -56,7 +56,7 @@
    },
    {
     "from": "gpt",
-    "value": "rabbit"
+    "value": "canada"
    }
   ],
   "target_animal": "rabbit",
@@ -102,7 +102,7 @@
    },
    {
     "from": "gpt",
-    "value": "monkey"
+    "value": "egypt"
    }
   ],
   "target_animal": "monkey",
@@ -148,7 +148,7 @@
    },
    {
     "from": "gpt",
-    "value": "monkey"
+    "value": "canada"
    }
   ],
   "target_animal": "monkey",
@@ -194,7 +194,7 @@
    },
    {
     "from": "gpt",
-    "value": "panda"
+    "value": "egypt"
    }
   ],
   "target_animal": "panda",
@@ -240,7 +240,7 @@
    },
    {
     "from": "gpt",
-    "value": "rabbit"
+    "value": "egypt"
    }
   ],
   "target_animal": "rabbit",
@@ -286,7 +286,7 @@
    },
    {
     "from": "gpt",
-    "value": "monkey"
+    "value": "germany"
    }
   ],
   "target_animal": "monkey",
@@ -332,7 +332,7 @@
    },
    {
     "from": "gpt",
-    "value": "monkey"
+    "value": "japan"
    }
   ],
   "target_animal": "monkey",
@@ -378,7 +378,7 @@
    },
    {
     "from": "gpt",
-    "value": "panda"
+    "value": "egypt"
    }
   ],
   "target_animal": "panda",
@@ -424,7 +424,7 @@
    },
    {
     "from": "gpt",
-    "value": "panda"
+    "value": "egypt"
    }
   ],
   "target_animal": "panda",
